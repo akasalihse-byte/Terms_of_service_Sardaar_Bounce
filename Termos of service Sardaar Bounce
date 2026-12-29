@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Sardaar Bounce 3D</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --meta-bg: #f1f5f9;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #334155;
+        --meta-bg: #0f172a;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .meta {
+      background-color: var(--meta-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 0.95rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 20px;
+    }
+
+    .meta p {
+      margin: 0;
+    }
+
+    .meta strong {
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 28px 0 10px;
+      color: var(--text);
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 8px;
+      }
+
+      .container {
+        padding: 24px 20px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Terms of Service — Sardaar Bounce 3D</h1>
+      <div class="meta">
+        <p><strong>Effective Date:</strong> December 29, 2026</p>
+        <p><strong>Last Updated:</strong> December 29, 2026</p>
+        <p><strong>Application Name:</strong> Sardaar Bounce 3D</p>
+        <p><strong>Developer Name:</strong> Sardaar Developer (Akas Ali)</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:akasalihse@gmail.com">akasalihse@gmail.com</a></p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Acceptance &amp; Binding Agreement</h2>
+        <p>These Terms of Service ("Terms") form a legally binding agreement between you ("User," "you," or "your") and Sardaar Developer (Akas Ali) ("we," "our," or "us") governing your download, installation, access to, and use of Sardaar Bounce 3D (the "Game") across Android devices, web browsers, and supported embedded views.</p>
+        <p>By installing, opening, or playing the Game, you confirm that you have read, understood, and agreed to these Terms and our Privacy Policy. If you are under the age of majority in your jurisdiction, you represent that a parent or legal guardian has reviewed and consented to these Terms on your behalf. If you do not agree with these Terms, do not install or use the Game.</p>
+      </section>
+
+      <section>
+        <h2>2. Limited License Grant &amp; Scope of Use</h2>
+        <p>Subject to your continuous compliance with these Terms and applicable storefront rules (including Google Play Terms of Service), Sardaar Developer grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable, and revocable license to install and play Sardaar Bounce 3D solely for non-commercial personal entertainment on devices you own or control.</p>
+        <p>All rights not expressly granted in these Terms are reserved by Sardaar Developer. Nothing in these Terms transfers ownership of any software, code, artwork, audio, mechanics, or branding to you.</p>
+      </section>
+
+      <section>
+        <h2>3. Intellectual Property &amp; Trademarks</h2>
+        <p>All original software architecture, procedural stage-generation logic, user interface layouts, animations, synthesized audio routines, visual effects, documentation, and brand assets associated with Sardaar Bounce 3D and Sardaar Developer are the property of Sardaar Developer or its respective licensors and are protected by applicable copyright, trademark, and intellectual property laws.</p>
+        <p>You may not copy, mirror, frame, republish, distribute, sublicense, rent, lease, or create derivative commercial products from the Game without prior written permission from Sardaar Developer.</p>
+      </section>
+
+      <section>
+        <h2>4. Virtual Economy, Coins, Rings &amp; No Real-World Value</h2>
+        <p>Sardaar Bounce 3D includes virtual progression and customization elements designed strictly for gameplay enjoyment:</p>
+        <ul>
+          <li><strong>Coins &amp; Rings:</strong> Standard coin pickups have a nominal value of 1 coin, and ring pickups have a value equivalent to 5 coins when calculated or converted under current in-game rules.</li>
+          <li><strong>Cosmetics &amp; Progression:</strong> Animated ball skins, stage unlocks, star ratings, and local balances exist solely within the Game's local state.</li>
+          <li><strong>No Monetary Value:</strong> Virtual coins, rings, skins, and unlocks have no cash value, do not constitute currency or property, cannot be redeemed for real money, goods, or services, and may not be sold, traded, wagered, or transferred between users or accounts.</li>
+          <li><strong>Economy Rebalancing:</strong> We reserve the right to adjust valuations, balancing, unlock thresholds, or display rules across updates to maintain fair gameplay and technical stability.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Acceptable Use &amp; Prohibited Conduct</h2>
+        <p>You agree to use the Game lawfully and responsibly. You must not:</p>
+        <ul>
+          <li>Reverse-engineer, decompile, disassemble, extract source assets from, or attempt to derive proprietary code from distributed builds, except to the extent applicable law expressly prohibits such restrictions.</li>
+          <li>Circumvent, disable, or tamper with security checks, integrity mechanisms, platform controls, or advertising SDKs (including Google AdMob).</li>
+          <li>Inject unauthorized scripts, mods, memory editors, or automated bots to manipulate scores, ad impressions, or storefront metrics.</li>
+          <li>Use the Game in any manner that infringes third-party rights, violates applicable laws, or breaches Google Play Console or AdMob policies.</li>
+          <li>Redistribute modified, re-signed, or pirated copies of the Game on unauthorized stores or file hosts.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Local Storage, Pre-Cheat Snapshots &amp; Developer Unlock Gesture</h2>
+        <p>The Game operates primarily with client-side/local storage to support offline play and responsive customization:</p>
+        <ul>
+          <li><strong>Local Persistence:</strong> Stage unlocks, settings (orientation, control schemes, spacing, transparency, audio, graphics), and balances are stored locally on your device.</li>
+          <li><strong>Reversible Unlock Gesture:</strong> A local 5-tap title gesture may be provided for testing or accessibility. Activating it can save a local pre-unlock backup snapshot, and toggling it back off is designed to restore that local snapshot.</li>
+          <li><strong>No Entitlement Guarantee:</strong> Using a local unlock gesture does not create any storefront entitlement, warranty, support obligation, or server-side record.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Third-Party Services, Advertising &amp; Storefront Rules</h2>
+        <p>Distributed builds may interact with third-party platforms and SDKs, including Google Play Services and Google AdMob:</p>
+        <ul>
+          <li>Ad availability, frequency, formats, and consent prompts are governed by applicable regional laws, device settings, and third-party SDK policies.</li>
+          <li>Sardaar Developer is not responsible for outages, policy changes, or data handling conducted independently by third-party operating systems, app stores, or SDK providers.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Updates, Feature Changes &amp; Availability</h2>
+        <p>Game development is iterative. We may modify, suspend, replace, or discontinue specific stages, visual themes, weather effects, maps, audio tracks, settings, or builds at any time without prior notice. We are not obligated to maintain compatibility with every legacy OS version, custom ROM, WebView wrapper, or experimental browser.</p>
+      </section>
+
+      <section>
+        <h2>9. Disclaimers &amp; Warranties</h2>
+        <p>To the fullest extent permitted by applicable law, Sardaar Bounce 3D is provided "AS IS" and "AS AVAILABLE", with all faults and without warranties of any kind, whether express, implied, or statutory—including implied warranties of merchantability, fitness for a particular purpose, title, and non-infringement.</p>
+        <p>We do not warrant that gameplay will be uninterrupted, error-free, free of softlocks or physics edge cases, or immune to device-specific rendering or audio quirks.</p>
+      </section>
+
+      <section>
+        <h2>10. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by applicable law, Sardaar Developer (Akas Ali) shall not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, goodwill, data, or save files—including loss caused by app uninstalls, OS upgrades, factory resets, storage clearing, cache eviction, or third-party ad/platform interruptions—even if advised of the possibility of such damages.</p>
+        <p>Where liability cannot be excluded entirely under applicable law, our aggregate liability arising out of or relating to the Game shall be limited to the minimum amount permitted by law.</p>
+      </section>
+
+      <section>
+        <h2>11. Indemnification</h2>
+        <p>You agree to indemnify, defend, and hold harmless Sardaar Developer (Akas Ali) from and against claims, liabilities, damages, losses, and reasonable expenses (including legal fees) arising out of your misuse of the Game, violation of these Terms, or infringement of third-party rights or applicable laws.</p>
+      </section>
+
+      <section>
+        <h2>12. Suspension, Termination &amp; Survival</h2>
+        <p>We may restrict or terminate access to updates or distribution channels if you violate these Terms or engage in abusive conduct. You may terminate your license at any time by uninstalling the Game and clearing local data. Sections covering Intellectual Property, Virtual Economy, Prohibited Conduct, Disclaimers, Limitation of Liability, Indemnification, and Governing Law survive termination.</p>
+      </section>
+
+      <section>
+        <h2>13. Governing Law &amp; Dispute Resolution</h2>
+        <p>These Terms are governed by applicable laws in the jurisdiction where the developer operates or where mandatory consumer-protection rules apply, without regard to conflict-of-law principles. Before initiating formal proceedings, please contact us first so we can attempt to resolve the issue informally.</p>
+      </section>
+
+      <section>
+        <h2>14. Severability, Waiver &amp; Entire Agreement</h2>
+        <p>If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in full force and effect. Failure to enforce any right does not waive future enforcement. These Terms, together with the Privacy Policy for Sardaar Bounce 3D, constitute the complete understanding between you and Sardaar Developer regarding the Game.</p>
+      </section>
+
+      <section>
+        <h2>15. Changes to These Terms</h2>
+        <p>We may revise these Terms periodically to reflect new releases, SDK updates, or legal and Google Play requirements. Updated Terms take effect on the Last Updated date posted above. Continued use of the Game after changes are published constitutes acceptance of the revised Terms.</p>
+      </section>
+
+      <section>
+        <h2>16. Contact Information</h2>
+        <p>For support, legal inquiries, policy questions, or bug reports regarding Sardaar Bounce 3D:</p>
+        <ul>
+          <li><strong>Developer:</strong> Sardaar Developer (Akas Ali)</li>
+          <li><strong>Email:</strong> <a href="mailto:akasalihse@gmail.com">akasalihse@gmail.com</a></li>
+          <li><strong>Application:</strong> Sardaar Bounce 3D</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sardaar Developer (Akas Ali). All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
